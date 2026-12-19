@@ -8,10 +8,7 @@
 
 ## What We Do
 
-- 🚀 **Innovation**: Pioneering new technologies and methodologies
-- 💡 **Development**: Creating robust, scalable software solutions
-- 👥 **Collaboration**: Building strong partnerships and community connections
-- 🌟 **Excellence**: Maintaining high standards in everything we deliver
+We **[Take No Agent's Word for It](https://docs.google.com/presentation/d/e/2PACX-1vTuGlp71JuI5Ngts6sMv_Bhi9LzClH0_hyIO19ZTq6zLvGOZ87mpTOhhVHu0aWVpHYHgnHgUkrepjpz/pub?start=false&loop=false&delayms=3000)**, and we enable innovators in the Next Scientific Revolution to do the same.
 
 ## Get Involved
 
